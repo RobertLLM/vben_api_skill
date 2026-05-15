@@ -1,0 +1,23 @@
+{
+  "skill_name": "springboot-api-scaffold",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "在当前目录生成一个可运行的 backend-api，使用 Spring Boot 3、Java 17、MySQL、MyBatis Plus、JWT 登录认证、统一返回体、全局异常处理和 Swagger 3。请包含 login、me 接口、application.yml、init.sql 和 README。",
+      "expected_output": "生成完整的 Maven 后端脚手架，目录分层清晰，包含 JWT 鉴权、统一返回结构、OpenAPI 配置和数据库初始化脚本，并在 init.sql 中默认包含 user、casbin_rule、router 三张表。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "帮我做一个通用 Java API starter，包名用 com.acme.admin，项目名 admin-api，要求 Spring Boot 3 + MyBatis Plus + MySQL + JWT，提供统一异常处理和分页返回结构。",
+      "expected_output": "在自定义项目名和包名下生成可扩展脚手架，返回结构和分页结构符合 skill 约定，默认 user 表字段沿用 nick_name、create_at、update_at、delete_at 等命名。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "把一个标准的后端模板搭出来，重点是后续新人能直接二开，所以代码要清晰，最好带 init.sql、README、Swagger bearer token 配置和一个示例 User 模块。",
+      "expected_output": "生成面向二次开发的清晰脚手架，包含说明文档、数据库脚本、Swagger bearer 配置和 User 示例模块，且数据库默认 schema 为 user、casbin_rule、router 三张表。",
+      "files": []
+    }
+  ]
+}
